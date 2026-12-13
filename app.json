@@ -1,0 +1,5 @@
+{ "expo": { "name": "Tirage 5/90", "slug": "tirage590", "version": "2.0.0", "orientation": "portrait",
+  "icon": "./assets/icon.png",
+  "android": { "package": "ne.mkoulo.tirage590",
+    "adaptiveIcon": { "foregroundImage": "./assets/adaptive.png", "backgroundColor": "#FFFFFF" } },
+  "plugins": [["expo-splash-screen", { "image": "./assets/logo.png", "imageWidth": 220, "backgroundColor": "#FFFFFF" }]] } }
